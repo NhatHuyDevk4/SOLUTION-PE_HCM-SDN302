@@ -5,7 +5,7 @@ const generateAccessToken = (customers) =>
     jwt.sign(
         { id: customers._id || customers.id },
         process.env.JWT_SECRET,
-        { expiresIn: '3d' }
+        { expiresIn: '1h' }
     );
 
 module.exports = { generateAccessToken };

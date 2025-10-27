@@ -10,7 +10,7 @@ const ApiRouter = require("./routes/api.route");
 
 const app = express();
 app.use(bodyParser.json());
-app.use(morgan("dev")); 
+app.use(morgan("dev"));
 
 app.get("/", async (req, res, next) => {
     res.status(200).send({ message: "Welcome to Restful API server" });
